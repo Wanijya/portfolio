@@ -88,7 +88,12 @@ export default function About() {
               <TextReveal as="p" className="lead muted" stagger={0.01}>
                 I ship with Docker, Kubernetes and AWS, connect services with RabbitMQ, and bring interfaces to life with GSAP and Three.js. I am available for freelance work and can handle everything a full-stack project needs.
               </TextReveal>
-              <Button to="/contact" variant="ghost">Hire me for freelance</Button>
+              <div className={styles.actions}>
+                <Button to="/contact" variant="ghost"> Hire me for freelance </Button>
+                <Button href={site.resumeUrl} variant="ghost" target="_blank" rel="noopener noreferrer">
+                  View Resume
+                </Button>
+              </div>
             </div>
           </div>
         </section>

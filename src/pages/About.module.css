@@ -46,11 +46,23 @@
 .sticky {
   align-self: start;
 }
+
 .bioText {
   display: flex;
   flex-direction: column;
   gap: 2rem;
 }
+.actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.actions > * {
+  flex: 1;
+}
+
 .bioLead {
   text-transform: none;
   letter-spacing: -0.02em;

@@ -9,6 +9,7 @@ export const site = {
   portrait: "/images/waniport.png", // e.g. '/images/portrait.jpg'
   url: import.meta.env.VITE_SITE_URL || "https://yourdomain.com",
   contactEndpoint: import.meta.env.VITE_CONTACT_ENDPOINT || "",
+  resumeUrl: "https://drive.google.com/file/d/1v-P2950W5rh022qq2fuEaS36nEmIIolm/view?usp=drive_link",
 };
 
 export const navLinks = [
