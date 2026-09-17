@@ -29,7 +29,6 @@ export const experience = [
     company: "B.Tech in Computer Science & AI/ML",
     text: "Completed my engineering degree while exploring software development beyond the classroom. During this journey, I built my foundation in programming and gradually moved into web development, backend systems, databases, Python, SQL and cloud technologies through hands-on learning, projects and internships.",
   },
-  ,
 ];
 
 // Adjust these numbers to match your real track record.

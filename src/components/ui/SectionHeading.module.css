@@ -1,2 +1,10 @@
-.heading { display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: clamp(2.5rem, 6vw, 5rem); }
-.center { align-items: center; text-align: center; }
+.heading {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: clamp(2.5rem, 6vw, 5rem);
+}
+.center {
+  align-items: center;
+  text-align: center;
+}
